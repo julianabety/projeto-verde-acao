@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+$button-color: #66bb6a;
+// estilização do header
+header{
+    background-image: url("./img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height:80vh;
+    color:#fff;
+}
+
+.box-header{
+    background-color: rgba(0,0,0,0.4);
+    width: 100%;
+    padding: 110px 40px 40px 40px;
+    display: inline-block;
+    text-align: center;
+    height: inherit;
+
+    h1{
+        font-size: 3rem;
+        margin-top: 15px;
+    }
+
+    p{
+        font-size: 1.1rem;
+        width:50 vw;
+        margin: 0 auto;
+        margin-bottom: 25px;
+    }
+
+    button{
+        background-color: $button-color;
+        color:#fff;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+}
+
+//estilização da seção de cards - dentro da main
+.cards{
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #F1F8E9;
+}
+
+article{
+    width: 220px;
+    height: 328px;
+    border-radius: 30px;
+    display: inline-block;
+    margin:15 px;
+    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5);
+    margin-right: 20px;
+   
+
+    img{
+        width: 100%;
+        height:50%;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+
+      h3{
+        margin-top: 20px;
+    }
+
+    p{
+        margin-top: 15px;
+    }
+
+    button{
+        background-color: $button-color;
+        color:#fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 30px;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+}
+
+// estilização do formulário - dentro da main
+.form{
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #C8E6C9; 
+    h2{
+        margin-bottom: 25px;
+        color:#2A2A2A;
+        font-size: 32px;
+    }
+
+    h3{
+        margin-bottom: 15px;
+        color:#767676;
+        font-size: 16px;
+    }
+    input, textarea{
+        width: 300px;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: none;
+        border-radius: 10px;
+        display: block;
+        margin-top: 15px;
+        margin-right: auto;
+        margin-left: auto;
+
+    }
+    select{
+        width: 300px;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: none;
+        border-radius: 10px;
+        display: block;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    button{
+        background-color: $button-color;
+        color:#fff;
+        border: none;
+        width: 300px;
+        padding: 10px;
+        border-radius: 30px;
+        cursor: pointer;
+        margin-top: 15px;
+        font-size: 15px;
+    }
+}
+
+// estilização do footer
+footer{
+    background-color: #66BB6A;
+    color: #fff;
+    padding: 15px 30px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+    font-size: 15px;
+
+}
